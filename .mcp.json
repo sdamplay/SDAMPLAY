@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "context": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-context"],
+      "env": {
+        "CONTEXT_API_KEY": "${CONTEXT_API_KEY}"
+      }
+    },
+    "exa": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-exa"],
+      "env": {
+        "EXA_API_KEY": "${EXA_API_KEY}"
+      }
+    }
+  }
+}
